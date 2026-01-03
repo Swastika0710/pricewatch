@@ -1,0 +1,34 @@
+products:
+  # BOOTS (real product pages)
+  - id: boots_maybelline_fit_me
+    site: boots
+    url: "https://www.boots.com/maybelline-fit-me-matte-and-poreless-foundation-10213975"
+    scraper: html
+    price:
+      type: jsonld
+      jsonld_offer_path: "offers.price"
+
+  - id: boots_beauty_drop_box
+    site: boots
+    url: "https://www.boots.com/boots-the-beauty-drop-beauty-box-10371501"
+    scraper: html
+    price:
+      type: jsonld
+      jsonld_offer_path: "offers.price"
+
+  # H&M (real product pages)
+  - id: hm_5_pack_socks
+    site: hm
+    url: "https://www2.hm.com/en_gb/productpage.1197409011.html"
+    scraper: html
+    price:
+      type: css
+      selector: "span[data-testid='price-value'], .price-value"
+
+  - id: hm_knitted_jumper
+    site: hm
+    url: "https://www2.hm.com/en_gb/productpage.0983240054.html"
+    scraper: html
+    price:
+      type: css
+      selector: "span[data-testid='price-value'], .price-value"

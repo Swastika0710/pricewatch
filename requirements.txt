@@ -1,0 +1,11 @@
+python-dotenv
+pydantic
+pyyaml
+requests
+beautifulsoup4
+lxml
+pandas
+numpy
+fastapi
+uvicorn
+playwright
